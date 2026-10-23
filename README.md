@@ -21,6 +21,10 @@
 
 ![Sơ đồ mạch](./circuit-diagram.jpg)
 
+## Ảnh thực tế
+
+![Ảnh thực tế](./demo-image.png)
+
 ## 🎥 Video demo
 
 📂 Video nằm trong thư mục dự án: [demo.mp4](./demo.mp4)
